@@ -1,0 +1,460 @@
+.service_block{
+  margin-top: 51px;
+  margin-bottom: 30px;
+}
+
+.service_block_before_title{
+  color:#860D1B;
+  margin-bottom: 13px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.service_block_title{
+  color: #333333;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+
+.service_block_desc{
+  color: #B1B1B1;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 14px;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.btn_red,
+.btn_red:hover,
+.btn_red:focus,
+.btn_red:active{
+  background: #860D1B;
+  border-radius: 3px;
+  padding: 10px 15px;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+.service_block_btns{
+  margin-top: 46px;
+}
+
+
+.questions .question{
+  font-size: 18px;
+  color: #860D1B;
+  font-weight: bold;
+  margin-bottom: 25px;
+  padding-left: 44px;
+  margin-top: 40px;
+  cursor: pointer;
+  position: relative;
+}
+
+/* .questions .question:first-child{
+  margin-top: 0;
+} */
+
+.questions .question:before{
+  content:'';
+  display: block;
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border: 1px solid #DDDDDD;
+  border-radius: 50%;
+  background: url(../images/question_arr.png) 50% 50% no-repeat;
+  left: 0;
+  top: -1px;
+  transition:all 0.3s;
+  transform: rotate(180deg);
+}
+
+.questions .question.active:before{
+  transform: rotate(0deg);
+}
+
+.questions .answer{
+  display: none;
+  padding-left: 44px;
+  font-size: 15px;
+  color: #888888;
+}
+
+.questions .answer p{
+  margin-bottom: 0;
+  padding-bottom: 1rem;
+}
+
+
+.questions_after{
+  color: #333333;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 50px;
+  margin-bottom: 40px;
+}
+
+.questions_after span{
+  color: #860D1B;
+}
+
+
+.btn.btn-hollow-white{
+  color: #ffffff;
+}
+
+.staff-detail{
+	width: 770px;
+	max-width: 100%;
+	margin: 0 auto;
+}
+
+.staff-detail img{
+	max-width: 100%;
+}
+
+.staff-detail .page-title{
+	font-size: 32px;
+	font-weight: 700;
+	margin-bottom: 10px;
+}
+
+.flex-align-center{
+	display: flex;
+	align-items: center;
+}
+
+.staff-position{
+	
+}
+
+.staff-detail-text{
+	margin: 50px 0 30px 0;
+	font-size: 14px;
+	line-height: 1.8;
+}
+
+
+.taff--detail-exp-title{
+	font-size: 20px;
+	margin-bottom: 15px;
+}
+
+.taff--detail-exp-value{
+	font-size: 28px;
+	font-weight: 700;
+}
+
+.staff-list{
+	
+}
+
+.staff-list .items{
+	display: flex;
+  flex-direction: row;
+	flex-wrap: wrap;
+	margin: 0 -15px;
+}
+@supports (display: grid) {
+	.staff-list .items{
+		display: grid;
+		grid-gap: 30px;
+		grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+		margin: 0;
+	}
+	@media (max-width: 667px){
+		.staff-list .items{
+			display: block;
+		}
+	}
+}
+
+.staff-item{
+	display: block;
+	position: relative;
+	overflow: hidden;
+	margin: 0 10px 30px 10px;
+	flex: 1 0 290px;
+	max-width: 350px;
+}
+@supports (display: grid) {
+	.staff-item{
+		margin: 0;
+	}
+	@media (max-width: 667px){
+		.staff-item{
+			max-width: 100%;
+			margin-bottom: 30px;
+		}
+	}
+}
+
+.staff-item-image{
+	display: block;
+	max-width: 100%;
+	width: 100%;
+	/* height: 404px; */
+	object-fit: cover;
+}
+
+.staff-item-info{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	position: absolute;
+	text-align: center;
+	background: #CDBF9F;
+	opacity: 0;
+	transform: translateY(100%);
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	padding: 20px;
+	transition: all 0.25s linear;
+	pointer-events: none;
+}
+
+.staff-item:hover .staff-item-info{
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.staff-item:hover .staff-item-info{
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.staff-item-title{
+	font-size: 24px;
+	font-weight: 500;
+	color: #333333;
+}
+
+.staff-item-position{
+	font-size: 14px;
+	font-weight: 500;
+	color: #333333;
+	opacity: 0.62;
+}
+
+.staff-item-button{
+	display: inline-flex;
+	align-items: center;
+	height: 38px;
+	font-size: 14px;
+	font-weight: 600;
+	color: #fff;
+	text-transform: uppercase;
+	text-align: center;
+	padding: 0 30px;
+	background: #860D1B;
+	border-radius: 3px;
+	position: absolute;
+	left: 50%;
+	bottom: 35px;
+	transform: translateX(-50%);
+}
+
+.staff_section{
+	margin-bottom: 30px;
+}
+.staff_section.outsource{
+	margin-top: 90px;
+}
+
+
+.staff_section.administrative{
+	margin-bottom: 60px;
+}
+.staff_section.administrative .staff-item{
+	flex: 1 0 400px;
+}
+
+.staff_section.administrative .staff-list .items{
+	display: flex;
+	justify-content: center;
+	margin: 0 -15px;
+}
+.staff_section.administrative .staff-item{
+	max-width: 100%;
+	width: 350px;
+	flex: none;
+	margin: 0 15px 30px 15px;
+}
+
+@media (max-width: 667px){
+	.staff_section.administrative .staff-list .items{
+		display: block;
+		margin: 0;
+	}
+	.staff_section.administrative .staff-item{
+		margin: 0;
+		margin-bottom: 30px;
+	}
+}
+
+.company-advantages .block-title {
+	margin-top: 50px;
+	margin-bottom: 20px;
+}
+
+.company-advantages .block-description {
+	margin-bottom: 50px;
+	text-align: justify;
+}
+
+.advantage-card {
+	text-align: justify;
+}
+
+/* Advantages styles lg */
+@media (min-width: 992px){
+	
+	.company-advantages .img-block {
+		float: left;
+		height: 200px;
+		width: 100px;
+		position: relative;
+	}
+
+	.company-advantages .img-block img {
+		position: absolute;
+		margin: auto;
+		left: 0;
+		top: 0;
+		bottom: 0;
+		right: 0;
+	}
+
+	.advantage-card {
+		position: relative;
+		padding-left: 25px;
+		float: left;
+		width: calc(100% - 100px);
+		height: 200px;
+	}
+
+	.advantage-card .title {
+		font-weight: bold;
+		font-size: 20px;
+		opacity: 1;
+		transition: opacity 0.3s;
+
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		width: calc(100% - 100px);
+	}
+
+	.advantage-card .text {
+		opacity: 0;
+		transition: opacity 0.3s;
+
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		width: calc(100% - 100px);
+	}
+
+	.advantage-card:hover .text {
+		opacity: 1;
+		transition: opacity 0.3s;
+	}
+
+	.advantage-card:hover .title {
+		opacity: 0;
+		transition: opacity 0.3s;
+	}
+
+
+}
+
+/* Advantages styles md */
+@media (min-width: 544px) and (max-width: 991px){
+	.company-advantages .img-block {
+		float: left;
+		width: 100px;
+	}
+
+	.company-advantages .col-xs-12 {
+		margin-bottom: 50px;
+	}
+
+	.advantage-card {
+		padding-left: 25px;
+		float: left;
+		width: calc(100% - 100px);
+	}
+
+	.advantage-card .title {
+		font-weight: bold;
+		font-size: 20px;
+		margin-bottom: 10px;
+	}
+
+	.advantage-card .text {
+		
+	}
+}
+
+/* Advantages styles xs */
+@media (max-width: 543px){
+	.company-advantages .img-block {
+		width: 100px;
+		margin: 35px auto;
+	}
+
+	.company-advantages .col-xs-12 {
+		margin-bottom: 50px;
+	}
+
+	.advantage-card .title {
+		font-weight: bold;
+		font-size: 20px;
+		margin-bottom: 10px;
+	}
+
+	.advantage-card .text {
+		
+	}
+}
+
+.row-flex {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+
+.col-md-9.col-sm-9 p{
+	text-align: justify;
+}
+
+.footer{
+	background: #5f5f5f;
+}
+
+.footer a {
+	color: #d4d4d4;
+}
+
+.footer a.callback {
+	color: #d4d4d4 !important;
+	border-bottom: 1px dotted #d4d4d4 !important;
+}
+
+.footer .wi-group i{
+	color: #d4d4d4 !important;
+}
+
+.footer a:hover {
+	color: #fff;
+}

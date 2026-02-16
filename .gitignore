@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+ENV/
+venv.bak/
+
+# База данных
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Конфиденциальные данные
+.env
+.env.local
+.env.production
+.env.development
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+*.cache
+*.pid
+*.seed
+*.pid.lock
+
+# Директории с зависимостями
+site-packages/
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Файлы проекта (дампы, экспорт)
+project_*.txt
+smart_dump.py
+project_for_deepseek.txt
+project_complete.txt
+*.dump
+*.backup
+
+# Файлы отчётов
+coverage/
+htmlcov/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Файлы с секретами
+config.local.py
+*.secret.*
+secrets.*
+
+# Системные файлы Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Файлы Telegram бота (если генерируются)
+*.session
+*.session-journal
